@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://dof20ag08seyi"]
+
+[ext_resource type="Script" uid="uid://c3s83k8bsuudv" path="res://video_player.gd" id="1_klwme"]
+[ext_resource type="PackedScene" uid="uid://bx47wwm8078r" path="res://Scene/video.tscn" id="2_i67kh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_klwme"]
+size = Vector2(85.2813, 145.125)
+
+[node name="VideoPlayer" type="Area2D"]
+script = ExtResource("1_klwme")
+metadata/_custom_type_script = "uid://rt5r87b40we7"
+
+[node name="Video" parent="." instance=ExtResource("2_i67kh")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_klwme")

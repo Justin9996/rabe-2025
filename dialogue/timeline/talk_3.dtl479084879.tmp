@@ -1,0 +1,13 @@
+[style name="New_File"]
+[signal arg="talking"]
+join German1 leftmost [animation="Fade In Down"]
+join German1 leftmost [animation="Fade In Down"]
+German1: 怎么办拉贝？
+join 拉贝 leftmost [animation="Fade In Down"]
+拉贝: 我觉得...
+- 把门打开我们出去
+- 我们去跟日军谈谈
+join German1 center
+German1: 你疯了吗？
+join 拉贝 center
+拉贝: 不 ，我把我们的生命交出去

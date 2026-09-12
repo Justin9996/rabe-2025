@@ -1,0 +1,12 @@
+hello world!
+你好 
+label jump
+今天怎么样
+- 好
+	那就好
+	[end_timeline]
+- 不好
+	what happen
+	[wait time="1.0" hide_text="false" skippable="true"]
+	能和我说说吗？
+jump jump

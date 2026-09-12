@@ -1,0 +1,177 @@
+[gd_scene load_steps=14 format=3 uid="uid://gxjuoduw5bkm"]
+
+[ext_resource type="Script" uid="uid://0mdv8g8q5v58" path="res://Script/talk_ui.gd" id="1_0bat5"]
+[ext_resource type="Texture2D" uid="uid://c6peiuq80excl" path="res://asserts/UI/Menu.png" id="2_qgcbi"]
+[ext_resource type="Theme" uid="uid://cbw5wqt3g88cu" path="res://Resources/StyleBox/Title.tres" id="3_8such"]
+[ext_resource type="Theme" uid="uid://c5p14ll3o4b63" path="res://Resources/StyleBox/Button.tres" id="4_uict8"]
+[ext_resource type="Script" uid="uid://3xn7k1dbuwih" path="res://classes/Mybutton.gd" id="5_3f3vw"]
+[ext_resource type="Theme" uid="uid://co1ubug7pubr5" path="res://Resources/StyleBox/ButtonSmall.tres" id="6_upwed"]
+[ext_resource type="Theme" uid="uid://dl8x2v4y7tg3o" path="res://Resources/StyleBox/chat.tres" id="7_fseq7"]
+[ext_resource type="AudioStream" uid="uid://q4y35mm2vyp0" path="res://asserts/music/SFX/新消息.mp3" id="8_xv68f"]
+
+[sub_resource type="Theme" id="Theme_7nvce"]
+
+[sub_resource type="Animation" id="Animation_xv68f"]
+resource_name = "enter"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Control:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.378929, 1),
+"update": 0,
+"values": [Vector2(0, 360), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_8dfkn"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Control:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 360)]
+}
+
+[sub_resource type="Animation" id="Animation_qsh06"]
+resource_name = "out"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Control:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.406126, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 360)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qsh06"]
+_data = {
+&"RESET": SubResource("Animation_8dfkn"),
+&"enter": SubResource("Animation_xv68f"),
+&"out": SubResource("Animation_qsh06")
+}
+
+[node name="TalkUI" type="CanvasLayer"]
+script = ExtResource("1_0bat5")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_top = 360.0
+offset_right = 40.0
+offset_bottom = 400.0
+
+[node name="MainBack" type="NinePatchRect" parent="Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -5.0
+offset_top = -14.0
+offset_right = 147.0
+offset_bottom = 88.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3, 3)
+theme = SubResource("Theme_7nvce")
+texture = ExtResource("2_qgcbi")
+region_rect = Rect2(-0.625401, -0.758392, 48.2324, 33.5332)
+patch_margin_left = 8
+patch_margin_top = 9
+patch_margin_right = 7
+patch_margin_bottom = 6
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="Input" type="LineEdit" parent="Control"]
+offset_left = 54.0
+offset_top = 254.0
+offset_right = 342.0
+offset_bottom = 288.0
+theme = ExtResource("3_8such")
+placeholder_text = "按Enter发送"
+caret_blink = true
+
+[node name="Send" type="Button" parent="Control"]
+offset_left = 371.0
+offset_top = 252.0
+offset_right = 443.0
+offset_bottom = 289.0
+theme = ExtResource("4_uict8")
+theme_override_font_sizes/font_size = 20
+text = "发送"
+script = ExtResource("5_3f3vw")
+
+[node name="BackBack" type="NinePatchRect" parent="Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -11.0
+offset_top = -17.0
+offset_right = 32.0
+offset_bottom = 28.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_7nvce")
+texture = ExtResource("2_qgcbi")
+region_rect = Rect2(-0.625401, -0.758392, 48.2324, 33.5332)
+patch_margin_left = 8
+patch_margin_top = 9
+patch_margin_right = 7
+patch_margin_bottom = 6
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="Back" type="Button" parent="Control"]
+offset_left = 17.0
+offset_top = 9.0
+offset_right = 45.0
+offset_bottom = 40.0
+theme = ExtResource("6_upwed")
+theme_override_font_sizes/font_size = 20
+text = "×"
+script = ExtResource("5_3f3vw")
+
+[node name="ChatHistory" type="RichTextLabel" parent="Control"]
+z_index = 1
+texture_filter = 1
+custom_minimum_size = Vector2(380, 100)
+offset_left = 53.0
+offset_top = 37.0
+offset_right = 441.0
+offset_bottom = 240.0
+focus_mode = 2
+theme = ExtResource("7_fseq7")
+bbcode_enabled = true
+selection_enabled = true
+
+[node name="SendSFX" type="AudioStreamPlayer" parent="Control"]
+stream = ExtResource("8_xv68f")
+bus = &"SFX"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_qsh06")
+}
+
+[connection signal="pressed" from="Control/Back" to="." method="back"]
+[connection signal="meta_clicked" from="Control/ChatHistory" to="." method="_on_chat_history_meta_clicked"]

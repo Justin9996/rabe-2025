@@ -1,0 +1,194 @@
+[gd_scene load_steps=14 format=3 uid="uid://pkogv2gksjyg"]
+
+[ext_resource type="Texture2D" uid="uid://c6peiuq80excl" path="res://asserts/UI/Menu.png" id="1_dm5d2"]
+[ext_resource type="Script" uid="uid://c8kfv1nfdc0pw" path="res://Script/painting.gd" id="1_pejol"]
+[ext_resource type="Theme" uid="uid://c5p14ll3o4b63" path="res://Resources/StyleBox/Button.tres" id="2_pejol"]
+[ext_resource type="Script" uid="uid://b8we3wwtfpk4m" path="res://Script/painting_show.gd" id="2_pog1v"]
+[ext_resource type="Script" uid="uid://3xn7k1dbuwih" path="res://classes/Mybutton.gd" id="3_pog1v"]
+[ext_resource type="Texture2D" uid="uid://cr01o10qhma7q" path="res://asserts/UI/Back.png" id="4_kcifo"]
+[ext_resource type="AudioStream" uid="uid://b2d2nfpa30wxn" path="res://asserts/music/SFX/翻页.mp3" id="7_vfj0m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y2c3v"]
+size = Vector2(129, 224)
+
+[sub_resource type="Theme" id="Theme_kcifo"]
+
+[sub_resource type="Animation" id="Animation_vfj0m"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SettingsMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SettingsMenu/TextureRect:self_modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SettingsMenu/TextureRect:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(82, 42)]
+}
+
+[sub_resource type="Animation" id="Animation_wy750"]
+resource_name = "photo_in"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SettingsMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.392292, 1),
+"update": 0,
+"values": [Vector2(0, 320), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SettingsMenu/TextureRect:self_modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.5, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SettingsMenu/TextureRect:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.5, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(50, 30), Vector2(82, 42)]
+}
+
+[sub_resource type="Animation" id="Animation_f8mxl"]
+resource_name = "photo_out"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SettingsMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.02, 0.5),
+"transitions": PackedFloat32Array(0.482968, 2.73208, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 0), Vector2(0, 320)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_f8mxl"]
+_data = {
+&"RESET": SubResource("Animation_vfj0m"),
+&"photo_in": SubResource("Animation_wy750"),
+&"photo_out": SubResource("Animation_f8mxl")
+}
+
+[node name="Painting" type="Area2D"]
+script = ExtResource("1_pejol")
+photo = ExtResource("4_kcifo")
+metadata/_custom_type_script = "uid://rt5r87b40we7"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_y2c3v")
+
+[node name="PaintingShow" type="CanvasLayer" parent="."]
+script = ExtResource("2_pog1v")
+
+[node name="SettingsMenu" type="Control" parent="PaintingShow"]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -480.0
+offset_bottom = -320.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="SettingBack" type="NinePatchRect" parent="PaintingShow/SettingsMenu"]
+layout_mode = 1
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 460.0
+offset_bottom = 300.0
+theme = SubResource("Theme_kcifo")
+texture = ExtResource("1_dm5d2")
+region_rect = Rect2(-0.625401, -0.758392, 48.0207, 33.1641)
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 6
+patch_margin_bottom = 7
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Button" type="Button" parent="PaintingShow/SettingsMenu"]
+process_mode = 3
+layout_mode = 0
+offset_left = 171.0
+offset_top = 255.0
+offset_right = 340.0
+offset_bottom = 300.0
+scale = Vector2(0.8, 0.8)
+theme = ExtResource("2_pejol")
+theme_override_font_sizes/font_size = 28
+text = "返回"
+script = ExtResource("3_pog1v")
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="PaintingShow/SettingsMenu"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 82.0
+offset_top = 42.0
+offset_right = 402.0
+offset_bottom = 242.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="PaintingShow"]
+libraries = {
+&"": SubResource("AnimationLibrary_f8mxl")
+}
+
+[node name="Page" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_vfj0m")
+bus = &"SFX"

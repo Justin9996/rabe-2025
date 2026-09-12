@@ -1,0 +1,20 @@
+[signal arg="talking"]
+[style name="New_File"]
+labei:  [color=gray][i]（表情凝重）[/i][/color] 昨夜让大家受苦了...
+weierxunyisheng: [color=gray][i]（衣服上的血渍未干）[/i][/color] 医院地板上躺满孩子...十七个学生！我拿着没有麻药的手术刀...他们抓着我的白大褂哭喊"老师救命"…我却只能看着生命从指缝流走...
+dupuleixiaozhang: 我们的学校也被轰炸了...
+german: [color=gray][i]（突然捶向立柱）[/i][/color] 必须建立安全区！像上海市那样！[color=gray][i]（转身向拉贝伸手）[/i][/color] 我推举约翰·拉贝先生担任总指挥！
+weierxunyisheng: 拉贝先生来中国的时间最长,对中国最有了解,我也支持拉贝先生.
+label choice
+dupuleixiaozhang: 您愿意接受我们的委任吗?
+[wait_input hide_text="false"]
+- 我拒绝
+	labei: 我...恐怕难以担此重任。日军的暴行令人胆寒，我不确定自己能否保护好所有人。
+	german: 但是你忍心看着这些难民们被日军杀害吗？
+	dupuleixiaozhang: 拉贝先生，请三思！您是我们唯一的希望。
+	jump choice
+- 我接受
+	labei: 我同意担任安全区负责人。我在中国生活多年，受到这里人们诸多善意，如今他们深陷危难，我绝不能袖手旁观.
+	dupuleixiaozhang: 太好了，难民们有希望了！
+	labei: 那就暂时这么定吧，司机还在外边等我，我先告辞了。
+[signal arg="ending"]

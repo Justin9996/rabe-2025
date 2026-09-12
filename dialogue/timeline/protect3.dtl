@@ -1,0 +1,5 @@
+[signal arg="talking"]
+[style name="New_File"]
+labei: 听到了吗？各国使团的游轮已经抵达南京，你们还敢动手吗！？难道你们想让全世界都看到你们所谓"文明"的真面目吗？！
+shaozuo: （怒吼）全体撤退！
+[signal arg="ending3"]

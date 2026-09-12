@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://d876fm3rru1p"]
+
+[ext_resource type="Script" uid="uid://c5ax1bppkvcce" path="res://UI/begin.gd" id="1_igwu3"]
+[ext_resource type="PackedScene" uid="uid://b05lke0k21dw5" path="res://Scene/text.tscn" id="1_n7i82"]
+[ext_resource type="PackedScene" uid="uid://8x5p11mcbrid" path="res://Scene/full_screen_video.tscn" id="2_igwu3"]
+
+[node name="Begin" type="CanvasLayer"]
+script = ExtResource("1_igwu3")
+
+[node name="FullScreenVideo" parent="." instance=ExtResource("2_igwu3")]
+video_path = "uid://ra1hmuff7xol"
+normal_end = false
+
+[node name="Text" parent="." instance=ExtResource("1_n7i82")]
+next_scene = "uid://xw4s7h03p2wa"
+entry_point = "StartPoint"

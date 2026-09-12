@@ -1,0 +1,13 @@
+[gd_resource type="Theme" load_steps=5 format=3 uid="uid://dfj0ox0swehyk"]
+
+[ext_resource type="FontFile" uid="uid://dk5smjwwk3fxv" path="res://asserts/ttf/WenQuanYiBitmapSong16px.ttf" id="1_dswgv"]
+[ext_resource type="Texture2D" uid="uid://svfueicq8jgo" path="res://asserts/UI/tile_0039.png" id="1_mja1v"]
+[ext_resource type="Texture2D" uid="uid://bfejai5d5t7vn" path="res://asserts/UI/tile_0040.png" id="2_dswgv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mja1v"]
+
+[resource]
+CheckBox/fonts/font = ExtResource("1_dswgv")
+CheckBox/icons/checked = ExtResource("1_mja1v")
+CheckBox/icons/unchecked = ExtResource("2_dswgv")
+CheckBox/styles/focus = SubResource("StyleBoxEmpty_mja1v")

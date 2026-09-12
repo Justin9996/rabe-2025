@@ -1,0 +1,45 @@
+[gd_scene load_steps=4 format=3 uid="uid://8x5p11mcbrid"]
+
+[ext_resource type="Script" uid="uid://ckve1j0uc1gal" path="res://script/full_screen_video.gd" id="1_tn4jk"]
+[ext_resource type="Theme" uid="uid://c5p14ll3o4b63" path="res://resources/StyleBox/Button.tres" id="2_q156t"]
+[ext_resource type="Script" uid="uid://djrxccqnpd67l" path="res://scene/VideoSkip.gd" id="3_f1xd6"]
+
+[node name="FullScreenVideo" type="CanvasLayer"]
+script = ExtResource("1_tn4jk")
+
+[node name="VideoPlayer" type="VideoStreamPlayer" parent="."]
+z_index = 8
+custom_minimum_size = Vector2(200, 200)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand = true
+bus = &"Video"
+
+[node name="ColorRect" type="ColorRect" parent="."]
+z_index = 9
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Button" type="Button" parent="."]
+process_mode = 3
+z_index = 9
+offset_left = 11.0
+offset_top = 8.00002
+offset_right = 105.0
+offset_bottom = 53.0
+scale = Vector2(0.8, 0.8)
+theme = ExtResource("2_q156t")
+theme_override_font_sizes/font_size = 28
+text = "跳过"
+script = ExtResource("3_f1xd6")
+
+[connection signal="skip" from="Button" to="." method="skip"]

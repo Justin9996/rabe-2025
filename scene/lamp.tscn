@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=3 uid="uid://cd7kr485xq6no"]
+
+[ext_resource type="Script" uid="uid://d1gxdn57t6oox" path="res://script/lamp.gd" id="1_l3ivm"]
+[ext_resource type="Texture2D" uid="uid://bk5yyos2iadgp" path="res://asserts/Map/Map4/2d_lights_and_shadows_neutral_point_light.webp" id="2_ocsv1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l3ivm"]
+size = Vector2(188, 155.75)
+
+[node name="Lamp" type="Area2D"]
+script = ExtResource("1_l3ivm")
+
+[node name="PointLight2D" type="PointLight2D" parent="."]
+rotation = 3.14159
+scale = Vector2(1.92067, -1.43575)
+color = Color(0.976471, 0.72549, 0.309804, 0.847059)
+energy = 0.36
+shadow_enabled = true
+texture = ExtResource("2_ocsv1")
+
+[node name="PointLight2D2" type="PointLight2D" parent="."]
+light_mask = 2
+visibility_layer = 2
+scale = Vector2(1.82943, 1.08724)
+color = Color(0.976471, 0.72549, 0.309804, 0.847059)
+energy = 1.67
+texture = ExtResource("2_ocsv1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_l3ivm")

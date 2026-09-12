@@ -1,0 +1,11 @@
+[signal arg="talking"]
+[style name="New_File"]
+labeiready: [color=gray][i]挡在日本兵面前，厉声斥责[/i][/color] 你们无权进入安全区！立刻离开！
+ribingA:[color=gray][i]假笑着按住军刀[/i][/color] 拉贝先生，我们只是来“巡查”安全区的。
+labei: [color=gray][i]目光如炬[/i][/color] 所有人员均有备案！请出示军方命令！
+ribingA: [color=gray][i]（不屑一顾地摆手）[/i][/color]命令？南京现在是我们大日本帝国管理的城市，不需要任何命令。我们想来就来，想走就走。
+labei:[color=gray][i]指向围墙[/i][/color] 不需要命令怎么还翻围墙进来?若再擅闯，我马上就将此事通报贵国使馆与德国领事！让全世界都知道你们的暴行！
+ribingA: [color=gray][i]猛然拔刀半寸[/i][/color] 你在威胁皇军？
+labei: [color=gray][i]迎着刀锋上前一步[/i][/color] 国际安全区是你们长官亲自承认的！你敢动这里分毫，明日全世界的报纸都会登载你的暴行！
+ribingA: [color=gray][i]刀鞘狠狠砸向地面[/i][/color] ...好[color=gray][i]（转身朝大门走）[/i][/color]
+[signal arg="ending3"]

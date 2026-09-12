@@ -1,0 +1,207 @@
+[gd_scene load_steps=15 format=3 uid="uid://mk4omxmmbr4t"]
+
+[ext_resource type="Texture2D" uid="uid://c6peiuq80excl" path="res://asserts/UI/Menu.png" id="1_apctd"]
+[ext_resource type="Script" uid="uid://djxdj2rtrywd3" path="res://show_us.gd" id="1_mpys2"]
+[ext_resource type="Texture2D" uid="uid://c2tjux6wg5o4x" path="res://asserts/UI/subtitle.png" id="2_mpys2"]
+[ext_resource type="FontFile" uid="uid://dk5smjwwk3fxv" path="res://asserts/ttf/WenQuanYiBitmapSong16px.ttf" id="3_uhk1j"]
+[ext_resource type="StyleBox" uid="uid://cg5mravwy7h4m" path="res://Resources/StyleBox/SubTitle.tres" id="4_uelvk"]
+[ext_resource type="Theme" uid="uid://c5p14ll3o4b63" path="res://Resources/StyleBox/Button.tres" id="5_3wkhw"]
+[ext_resource type="Script" uid="uid://3xn7k1dbuwih" path="res://classes/Mybutton.gd" id="6_wkb2f"]
+
+[sub_resource type="Theme" id="Theme_jv21a"]
+
+[sub_resource type="Theme" id="Theme_nw3gg"]
+Label/colors/font_color = Color(0, 0, 0, 1)
+Label/colors/font_outline_color = Color(0, 0, 0, 1)
+Label/constants/outline_size = 3
+Label/font_sizes/font_size = 18
+Label/fonts/font = ExtResource("3_uhk1j")
+Label/styles/normal = ExtResource("4_uelvk")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uhk1j"]
+size = Vector2(146.5, 235)
+
+[sub_resource type="Animation" id="Animation_s6fiv"]
+resource_name = "enter"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/CreditsMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.406126, 1),
+"update": 0,
+"values": [Vector2(10, 320), Vector2(10, 2)]
+}
+
+[sub_resource type="Animation" id="Animation_ry4ct"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/CreditsMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(10, 2)]
+}
+
+[sub_resource type="Animation" id="Animation_6qtt3"]
+resource_name = "out"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/CreditsMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.406126, 1),
+"update": 0,
+"values": [Vector2(10, 2), Vector2(10, 320)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6qtt3"]
+_data = {
+&"RESET": SubResource("Animation_ry4ct"),
+&"enter": SubResource("Animation_s6fiv"),
+&"out": SubResource("Animation_6qtt3")
+}
+
+[node name="0219List" type="Area2D"]
+script = ExtResource("1_mpys2")
+metadata/_custom_type_script = "uid://rt5r87b40we7"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="CreditsMenu" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 10.0
+offset_top = 2.0
+offset_right = 10.0
+offset_bottom = 2.0
+scale = Vector2(0.6, 0.6)
+
+[node name="CreditsBack" type="NinePatchRect" parent="CanvasLayer/CreditsMenu"]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 23.0
+offset_top = 24.0
+offset_right = 263.0
+offset_bottom = 184.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3, 3)
+theme = SubResource("Theme_jv21a")
+texture = ExtResource("1_apctd")
+region_rect = Rect2(-0.625401, -0.758392, 48.6107, 32.934)
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 6
+patch_margin_bottom = 6
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="CreditsMenu" type="VBoxContainer" parent="CanvasLayer/CreditsMenu"]
+layout_mode = 0
+offset_left = 103.0
+offset_top = 54.0
+offset_right = 703.0
+offset_bottom = 467.0
+theme_override_constants/separation = 16
+
+[node name="Node" type="Control" parent="CanvasLayer/CreditsMenu/CreditsMenu"]
+layout_mode = 2
+
+[node name="NinePatchRect" type="NinePatchRect" parent="CanvasLayer/CreditsMenu/CreditsMenu/Node"]
+layout_mode = 0
+offset_left = 119.0
+offset_top = -7.0
+offset_right = 279.0
+offset_bottom = 38.0
+scale = Vector2(2, 2)
+texture = ExtResource("2_mpys2")
+region_rect = Rect2(0, 0, 48.0583, 15.4252)
+patch_margin_left = 4
+patch_margin_top = 4
+patch_margin_right = 5
+patch_margin_bottom = 5
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="Label4" type="Label" parent="CanvasLayer/CreditsMenu/CreditsMenu/Node"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 0
+offset_left = -14.0
+offset_top = 4.0
+offset_right = 574.0
+offset_bottom = 71.0
+theme = SubResource("Theme_nw3gg")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 64
+text = "最后一组"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Label4" type="Label" parent="CanvasLayer/CreditsMenu/CreditsMenu"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_uhk1j")
+theme_override_font_sizes/font_size = 64
+text = "     "
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/CreditsMenu/CreditsMenu"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_uhk1j")
+theme_override_font_sizes/font_size = 64
+text = "南园二舍0219"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label2" type="Label" parent="CanvasLayer/CreditsMenu/CreditsMenu"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_uhk1j")
+theme_override_font_sizes/font_size = 64
+text = "梁陈 袁琨林"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label3" type="Label" parent="CanvasLayer/CreditsMenu/CreditsMenu"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_uhk1j")
+theme_override_font_sizes/font_size = 64
+text = "章展豪 魏思远"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Back" type="Button" parent="CanvasLayer/CreditsMenu/CreditsMenu"]
+layout_mode = 2
+theme = ExtResource("5_3wkhw")
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+text = "返回"
+script = ExtResource("6_wkb2f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_uhk1j")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_6qtt3")
+}

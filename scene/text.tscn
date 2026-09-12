@@ -1,0 +1,69 @@
+[gd_scene load_steps=4 format=3 uid="uid://b05lke0k21dw5"]
+
+[ext_resource type="Script" uid="uid://cawt162jaiqj4" path="res://Script/text.gd" id="1_hvi86"]
+[ext_resource type="FontFile" uid="uid://dk5smjwwk3fxv" path="res://asserts/Front/WenQuanYiBitmapSong16px.ttf" id="2_3b77b"]
+[ext_resource type="AudioStream" uid="uid://c5ejxdu2ru5pg" path="res://asserts/Audio/SFX/写字.mp3" id="3_2os2q"]
+
+[node name="Text" type="CanvasLayer"]
+script = ExtResource("1_hvi86")
+
+[node name="Contents" type="RichTextLabel" parent="."]
+z_index = 9
+z_as_relative = false
+custom_minimum_size = Vector2(300, 240)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -206.0
+offset_top = -140.0
+offset_right = 211.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+bbcode_enabled = true
+
+[node name="Label" type="RichTextLabel" parent="."]
+z_index = 9
+z_as_relative = false
+texture_filter = 1
+custom_minimum_size = Vector2(200, 40)
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -100.0
+offset_top = -40.0
+offset_right = 100.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("2_3b77b")
+theme_override_font_sizes/bold_italics_font_size = 20
+theme_override_font_sizes/italics_font_size = 20
+theme_override_font_sizes/mono_font_size = 20
+theme_override_font_sizes/normal_font_size = 20
+theme_override_font_sizes/bold_font_size = 20
+bbcode_enabled = true
+text = "按[wave]空格键[/wave]继续
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="."]
+z_index = 8
+z_as_relative = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_2os2q")
+parameters/looping = true

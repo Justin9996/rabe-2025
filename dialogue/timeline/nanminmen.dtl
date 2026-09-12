@@ -1,0 +1,14 @@
+[style name="New_File"]
+[signal arg="talking"]
+nanminA: [color=gray][i](环顾四周，看见了许多和自己一样衣衫褴褛的难民)[/i][/color]
+nanminA:  [color=gray][i]攥着半张撕碎的结婚照蜷在墙角[/i][/color] “桂香...要是能再见你一面...”[color=gray][i]（突然呜咽出声）[/i][/color]
+yangcuiying:  [color=gray][i]跛着脚坐到她身旁轻抚后背[/i][/color] 大哥不怕，进了安全区， 拉贝先生会护着咱。
+nanminA: [color=gray][i]泪珠砸在照片碎片上[/i][/color] 我老婆被鬼子拖走时...还喊着我的名字...[color=gray][i]（突然嚎啕）[/i][/color] 
+yangcuiying: [color=gray][i]用袖口擦脸颊[/i][/color] 这群天杀的！我爹的菜摊...[color=gray][i]（哽咽）[/i][/color] 连秤杆都插进他胸口...
+nanminA: [color=gray][i]把照片碎片塞进衣襟[/i][/color] 嗯...
+yangcuiying:  [color=gray][i]指着自己左耳苦笑[/i][/color] 这耳朵挨了枪托就聋了。最痛是看着小幺儿...[color=gray][i]（突然抓住心口衣服）[/i][/color] 鬼子当着我娘的面...把他摔在石磨上...
+xiashuqin:[color=gray][i]掀开衣襟露出三道刀疤[/i][/color] 我家九口人，七个倒在血泊里。[color=gray][i]（搂住身旁小妹）[/i][/color] 那年我才八岁，醒来时四岁的妹妹在尸堆里找娘...[color=gray][i]（突然朝拉贝住宅方向看去）[/i][/color] 是先生把我们从死人坑扒出来的。
+yangcuiying:  [color=gray][i]望着墙角裹绷带的孩子[/i][/color] 还有那娃的脚...
+zhouwenbin: [color=gray][i]褪下破布鞋露出残缺的左脚[/i][/color] 鬼子进村那晚，全家逃得急忘了我。[color=gray][i]（三根断趾在寒风中发紫）[/i][/color] 醒来时摇篮泡在血里...[color=gray][i]（突然哽咽）[/i][/color] 后来我哥在门口捡柴禾，子弹嗖的穿过他大腿骨..
+yangcuiying: [color=gray][i]望向晨光中的宅门[/i][/color] 天亮了...[color=gray][i]（挣扎着站起整理衣襟）[/i][/color] 拉贝先生该来发粥了。
+[signal arg="ending"]

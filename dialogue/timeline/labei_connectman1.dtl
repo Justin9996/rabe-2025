@@ -1,0 +1,7 @@
+[signal arg="talking"]
+[style name="New_File"]
+labei: 这间厂房放置的是我们的发电机组,南京城,甚至整个江苏的用电都是我们供应的.
+connectman: 了不起!
+labei:[color=gray][i]（递出钥匙串）[/i][/color]今后就拜托您了！
+connectman: 好!感谢您多年的建设!回国以后,替我向德意志帝国的土地问好!
+[signal arg="ending1"]

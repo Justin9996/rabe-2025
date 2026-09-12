@@ -1,0 +1,155 @@
+[gd_scene load_steps=11 format=3 uid="uid://bx47wwm8078r"]
+
+[ext_resource type="Script" uid="uid://bf1ek1go2epwk" path="res://Script/video.gd" id="1_xbkng"]
+[ext_resource type="Texture2D" uid="uid://c6peiuq80excl" path="res://asserts/UI/Menu.png" id="2_op48d"]
+[ext_resource type="Theme" uid="uid://c5p14ll3o4b63" path="res://Resources/StyleBox/Button.tres" id="3_xbkng"]
+[ext_resource type="Script" uid="uid://djrxccqnpd67l" path="res://Scene/VideoSkip.gd" id="4_2tihm"]
+
+[sub_resource type="Theme" id="Theme_tci3v"]
+
+[sub_resource type="Animation" id="Animation_2tihm"]
+resource_name = "out"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SettingsMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.435275, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 360)]
+}
+
+[sub_resource type="Animation" id="Animation_dhinc"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SettingsMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SettingsMenu/VideoPlayer:self_modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_3ri7r"]
+resource_name = "enter"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SettingsMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.267943, 1),
+"update": 0,
+"values": [Vector2(0, 360), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_r7cm4"]
+resource_name = "tween"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SettingsMenu/VideoPlayer:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3ri7r"]
+_data = {
+&"RESET": SubResource("Animation_dhinc"),
+&"enter": SubResource("Animation_3ri7r"),
+&"out": SubResource("Animation_2tihm"),
+&"tween": SubResource("Animation_r7cm4")
+}
+
+[node name="Video" type="CanvasLayer"]
+script = ExtResource("1_xbkng")
+
+[node name="SettingsMenu" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 360.0
+offset_right = -480.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SettingBack" type="NinePatchRect" parent="SettingsMenu"]
+texture_filter = 1
+layout_mode = 1
+offset_left = 20.0
+offset_top = 5.0
+offset_right = 167.0
+offset_bottom = 107.0
+scale = Vector2(3, 3)
+theme = SubResource("Theme_tci3v")
+texture = ExtResource("2_op48d")
+region_rect = Rect2(-0.625401, -0.758392, 48.0207, 33.1641)
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 6
+patch_margin_bottom = 7
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="VideoPlayer" type="VideoStreamPlayer" parent="SettingsMenu"]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 1
+offset_left = 39.0
+offset_top = 24.0
+offset_right = 446.0
+offset_bottom = 249.0
+expand = true
+bus = &"Video"
+
+[node name="Button" type="Button" parent="SettingsMenu"]
+process_mode = 3
+layout_mode = 0
+offset_left = 176.0
+offset_top = 253.0
+offset_right = 345.0
+offset_bottom = 298.0
+scale = Vector2(0.8, 0.8)
+theme = ExtResource("3_xbkng")
+theme_override_font_sizes/font_size = 28
+text = "跳过"
+script = ExtResource("4_2tihm")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_3ri7r")
+}
+
+[connection signal="finished" from="SettingsMenu/VideoPlayer" to="." method="_on_finished"]
+[connection signal="pressed" from="SettingsMenu/Button" to="." method="_on_button_pressed"]

@@ -1,0 +1,41 @@
+[gd_resource type="Theme" load_steps=7 format=3 uid="uid://co1ubug7pubr5"]
+
+[ext_resource type="FontFile" uid="uid://dk5smjwwk3fxv" path="res://asserts/Front/WenQuanYiBitmapSong16px.ttf" id="1_gu652"]
+[ext_resource type="StyleBox" uid="uid://ldh3wqb5mp2x" path="res://resources/StyleBox/hover_smallbutton.tres" id="2_gu652"]
+[ext_resource type="StyleBox" uid="uid://3vcvuhnoogud" path="res://resources/StyleBox/smallButtonnormal.tres" id="3_u04y0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e2l4f"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mek3h"]
+bg_color = Color(0.913725, 0.831373, 0.670588, 1)
+border_width_bottom = 8
+border_color = Color(0.247059, 0.156863, 0.196078, 1)
+border_blend = true
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g84vb"]
+bg_color = Color(0.957489, 0.914127, 0.829965, 1)
+border_width_bottom = 8
+border_color = Color(0.247059, 0.156863, 0.196078, 1)
+border_blend = true
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_size = 4
+
+[resource]
+default_font_size = 4
+Button/colors/font_color = Color(0, 0, 0, 1)
+Button/font_sizes/font_size = 56
+Button/fonts/font = ExtResource("1_gu652")
+Button/styles/focus = SubResource("StyleBoxEmpty_e2l4f")
+Button/styles/hover = ExtResource("2_gu652")
+Button/styles/normal = ExtResource("3_u04y0")
+VScrollBar/styles/grabber = SubResource("StyleBoxFlat_mek3h")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxFlat_g84vb")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxFlat_g84vb")

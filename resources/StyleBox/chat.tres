@@ -1,0 +1,15 @@
+[gd_resource type="Theme" load_steps=3 format=3 uid="uid://dl8x2v4y7tg3o"]
+
+[ext_resource type="FontFile" uid="uid://dk5smjwwk3fxv" path="res://asserts/ttf/WenQuanYiBitmapSong16px.ttf" id="1_s8iah"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s8iah"]
+
+[resource]
+RichTextLabel/colors/selection_color = Color(0.882353, 0.784314, 0.588235, 0.737255)
+RichTextLabel/font_sizes/bold_font_size = 20
+RichTextLabel/fonts/bold_font = ExtResource("1_s8iah")
+RichTextLabel/fonts/bold_italics_font = ExtResource("1_s8iah")
+RichTextLabel/fonts/italics_font = ExtResource("1_s8iah")
+RichTextLabel/fonts/mono_font = ExtResource("1_s8iah")
+RichTextLabel/fonts/normal_font = ExtResource("1_s8iah")
+RichTextLabel/styles/focus = SubResource("StyleBoxEmpty_s8iah")

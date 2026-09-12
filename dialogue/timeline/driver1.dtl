@@ -1,0 +1,5 @@
+[style name="New_File"]
+[signal arg="talking"]
+driver: 先生，我们到了。
+labei: [color=gray][i]推开车门[/i][/color] 好，等我开完会就走。
+[signal arg="ending1"]

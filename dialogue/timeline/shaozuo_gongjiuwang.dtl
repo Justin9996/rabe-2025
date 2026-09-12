@@ -1,0 +1,10 @@
+[signal arg="talking"]
+[style name="New_File"]
+shaozuo: 我们已经从三面包围了南京,我们的坦克也在向西挺近,我们可以在不造成太大损失的情况下逼迫南京投降.
+chaoxianggongjiuwang: [color=gray][i]（愤怒）[/i][/color]我早就说过，不要带任何战俘回来！结果你还是带了几千人！
+shaozuo: [color=gray][i]（鞠躬）[/i][/color]非常抱歉！属下...
+chaoxianggongjiuwang: 住口！[color=gray][i]（停顿几秒）[/i][/color]你打算怎么处理？
+[wait time="1.0"]
+shaozuo: [color=gray][i]（面露难色）[/i][/color]短时间内处决数千人...有点困难…
+chaoxianggongjiuwang: 懦弱！[color=gray][i]（暴怒指向南京城墙）[/i][/color]明天早晨之前——我要看到所有战俘消失！必须让南京感受到巨大的压力！
+[signal arg="ending"]

@@ -1,0 +1,80 @@
+[gd_scene load_steps=7 format=3 uid="uid://do3hk5os6gtsn"]
+
+[ext_resource type="Script" uid="uid://dggqtp1tyrem8" path="res://ui/final_end.gd" id="1_v8bai"]
+[ext_resource type="FontFile" uid="uid://dk5smjwwk3fxv" path="res://asserts/Front/WenQuanYiBitmapSong16px.ttf" id="2_ced7l"]
+[ext_resource type="Theme" uid="uid://c5p14ll3o4b63" path="res://resources/StyleBox/Button.tres" id="3_o5y1k"]
+[ext_resource type="Script" uid="uid://3xn7k1dbuwih" path="res://classes/Mybutton.gd" id="4_od4ji"]
+[ext_resource type="PackedScene" uid="uid://8x5p11mcbrid" path="res://scene/full_screen_video.tscn" id="5_6owx8"]
+[ext_resource type="PackedScene" uid="uid://b05lke0k21dw5" path="res://scene/text.tscn" id="6_g0xip"]
+
+[node name="End" type="CanvasLayer"]
+script = ExtResource("1_v8bai")
+path = "uid://qbx0dg7tlym1"
+entry = "LE"
+
+[node name="ColorRect" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+custom_minimum_size = Vector2(200, 100)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_right = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_fonts/normal_font = ExtResource("2_ced7l")
+theme_override_font_sizes/normal_font_size = 60
+text = "完"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Start" type="Button" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -177.0
+offset_top = -57.0
+offset_right = -32.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("3_o5y1k")
+theme_override_font_sizes/font_size = 20
+text = "进入特典房间!"
+script = ExtResource("4_od4ji")
+
+[node name="Back" type="Button" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 39.0
+offset_top = -57.0
+offset_right = 181.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("3_o5y1k")
+theme_override_font_sizes/font_size = 20
+text = "返回标题"
+script = ExtResource("4_od4ji")
+
+[node name="Video" parent="." instance=ExtResource("5_6owx8")]
+video_path = "uid://b8gk2n7rew2l6"
+
+[node name="Text" parent="." instance=ExtResource("6_g0xip")]
+normal_end = false
+line_number = 8

@@ -1,0 +1,159 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="拉贝日记"
+config/description="回顾拉贝先生的故事,感受拉贝先生的善意!"
+config/version="5.22"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.4", "Forward Plus")
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/show_image=false
+boot_splash/fullsize=false
+boot_splash/use_filter=false
+config/icon="uid://c0p0oeltepeyd"
+config/windows_native_icon="res://rabe.ico"
+
+[audio]
+
+buses/default_bus_layout="res://Resources/default_bus_layout.tres"
+
+[autoload]
+
+Game="*res://game.tscn"
+Dialogic="*res://addons/dialogic/Core/DialogicGameHandler.gd"
+
+[dialogic]
+
+directories/dch_directory={
+"chaoxianggongjiuwang": "res://dialogue/character/chaoxianggongjiuwang.dch",
+"character/chaoxianggongjiuwang": "res://Dialogue/character/chaoxianggongjiuwang.dch",
+"character/connectman": "res://Dialogue/character/connectman.dch",
+"character/driver": "res://Dialogue/character/driver.dch",
+"character/dupuleixiaozhang": "res://Dialogue/character/dupuleixiaozhang.dch",
+"character/german": "res://Dialogue/character/german.dch",
+"character/labei": "res://Dialogue/character/labei.dch",
+"character/labeiready": "res://Dialogue/character/labeiready.dch",
+"character/nanminA": "res://Dialogue/character/nanminA.dch",
+"character/nanminB": "res://Dialogue/character/nanminB.dch",
+"character/ribingA": "res://Dialogue/character/ribingA.dch",
+"character/shaozuo": "res://Dialogue/character/shaozuo.dch",
+"character/weierxunyisheng": "res://Dialogue/character/weierxunyisheng.dch",
+"character/yangcuiying": "res://Dialogue/character/yangcuiying.dch",
+"character/zhouwenbin": "res://Dialogue/character/zhouwenbin.dch",
+"connectman": "res://dialogue/character/connectman.dch",
+"driver": "res://dialogue/character/driver.dch",
+"dupuleixiaozhang": "res://dialogue/character/dupuleixiaozhang.dch",
+"german": "res://dialogue/character/german.dch",
+"labei": "res://dialogue/character/labei.dch",
+"labeiready": "res://dialogue/character/labeiready.dch",
+"nanminA": "res://dialogue/character/nanminA.dch",
+"nanminB": "res://dialogue/character/nanminB.dch",
+"ribingA": "res://dialogue/character/ribingA.dch",
+"shaozuo": "res://dialogue/character/shaozuo.dch",
+"weierxunyisheng": "res://dialogue/character/weierxunyisheng.dch",
+"xiashiqin": "res://Dialogue/character/xiashiqin.dch",
+"xiashuqin": "res://dialogue/character/xiashiqin.dch",
+"yangcuiying": "res://dialogue/character/yangcuiying.dch",
+"zhouwenbin": "res://dialogue/character/zhouwenbin.dch"
+}
+directories/dtl_directory={
+"driver1": "res://dialogue/timeline/driver1.dtl",
+"driver2": "res://dialogue/timeline/driver2.dtl",
+"fanqiang1": "res://dialogue/timeline/fanqiang1.dtl",
+"fanqiang2": "res://dialogue/timeline/fanqiang2.dtl",
+"fanqiang3": "res://dialogue/timeline/fanqiang3.dtl",
+"fanqiang4": "res://dialogue/timeline/fanqiang4.dtl",
+"labei_connectman1": "res://dialogue/timeline/labei_connectman1.dtl",
+"labei_connectman2": "res://dialogue/timeline/labei_connectman2.dtl",
+"labei_connectman3": "res://dialogue/timeline/labei_connectman3.dtl",
+"matou1": "res://dialogue/timeline/matou1.dtl",
+"matou2": "res://dialogue/timeline/matou2.dtl",
+"meeting": "res://dialogue/timeline/meeting.dtl",
+"nanminmen": "res://dialogue/timeline/nanminmen.dtl",
+"protect1": "res://dialogue/timeline/protect1.dtl",
+"protect2": "res://dialogue/timeline/protect2.dtl",
+"protect3": "res://dialogue/timeline/protect3.dtl",
+"protect4": "res://dialogue/timeline/protect4.dtl",
+"shaozuo_gongjiuwang": "res://dialogue/timeline/shaozuo_gongjiuwang.dtl",
+"timeline/driver1": "res://Dialogue/timeline/driver1.dtl",
+"timeline/driver2": "res://Dialogue/timeline/driver2.dtl",
+"timeline/fanqiang1": "res://Dialogue/timeline/fanqiang1.dtl",
+"timeline/fanqiang2": "res://Dialogue/timeline/fanqiang2.dtl",
+"timeline/fanqiang3": "res://Dialogue/timeline/fanqiang3.dtl",
+"timeline/fanqiang4": "res://Dialogue/timeline/fanqiang4.dtl",
+"timeline/labei_connectman1": "res://Dialogue/timeline/labei_connectman1.dtl",
+"timeline/labei_connectman2": "res://Dialogue/timeline/labei_connectman2.dtl",
+"timeline/labei_connectman3": "res://Dialogue/timeline/labei_connectman3.dtl",
+"timeline/matou1": "res://Dialogue/timeline/matou1.dtl",
+"timeline/matou2": "res://Dialogue/timeline/matou2.dtl",
+"timeline/meeting": "res://Dialogue/timeline/meeting.dtl",
+"timeline/nanminmen": "res://Dialogue/timeline/nanminmen.dtl",
+"timeline/protect1": "res://Dialogue/timeline/protect1.dtl",
+"timeline/protect2": "res://Dialogue/timeline/protect2.dtl",
+"timeline/protect3": "res://Dialogue/timeline/protect3.dtl",
+"timeline/protect4": "res://Dialogue/timeline/protect4.dtl",
+"timeline/shaozuo_gongjiuwang": "res://Dialogue/timeline/shaozuo_gongjiuwang.dtl",
+"timeline/whereisdriver": "res://Dialogue/timeline/whereisdriver.dtl",
+"whereisdriver": "res://dialogue/timeline/whereisdriver.dtl"
+}
+layout/style_list=["res://dialogue/glossary/New_File.tres"]
+layout/default_style="Default"
+glossary/default_case_sensitive=true
+variables={}
+
+[display]
+
+window/size/viewport_width=480
+window/size/viewport_height=320
+window/size/window_width_override=1440
+window/size/window_height_override=960
+window/stretch/mode="canvas_items"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/dialogic/plugin.cfg")
+
+[gui]
+
+theme/custom_font="uid://ckiguxxvua4u6"
+
+[input]
+
+dialogic_default_action={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":4194309,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":0,"position":Vector2(0, 0),"global_position":Vector2(0, 0),"factor":1.0,"button_index":1,"canceled":false,"pressed":true,"double_click":false,"script":null)
+, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":32,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":88,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":0,"button_index":0,"pressure":0.0,"pressed":false,"script":null)
+]
+}
+ui_fly={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":76,"key_label":0,"unicode":108,"location":0,"echo":false,"script":null)
+]
+}
+
+[layer_names]
+
+2d_physics/layer_1="Player"
+2d_physics/layer_2="Enemy"
+2d_physics/layer_3="交互物品"
+2d_physics/layer_4="交互NPC"
+2d_physics/layer_5="背景"
+2d_physics/layer_6="wall and floor"
+2d_physics/layer_7="前景"
+2d_physics/layer_8="stair"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0

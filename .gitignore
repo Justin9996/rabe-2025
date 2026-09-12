@@ -1,0 +1,10 @@
+# Godot
+.godot/
+*.translation
+
+# Addons (第三方插件，不纳入版本控制)
+addons/
+
+# 大体积素材与打包文件
+*.zip
+项目文件.zip

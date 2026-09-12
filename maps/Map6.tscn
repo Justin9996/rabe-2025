@@ -1,0 +1,156 @@
+[gd_scene load_steps=19 format=3 uid="uid://3dyr1wh6hyh3"]
+
+[ext_resource type="Texture2D" uid="uid://crc0jm0shy7ps" path="res://asserts/Map/Map6/图层 10.png" id="1_8y772"]
+[ext_resource type="Script" uid="uid://vwoam253dll4" path="res://classes/world.gd" id="1_aolty"]
+[ext_resource type="Texture2D" uid="uid://cocyuf8xgg8sy" path="res://icon.svg" id="3_8wm1u"]
+[ext_resource type="PackedScene" uid="uid://cj7ae870hksqw" path="res://scene/player.tscn" id="3_md5c6"]
+[ext_resource type="Texture2D" uid="uid://eo85iyj6yhgq" path="res://asserts/Map/Map6/图层 12.png" id="4_sm7qs"]
+[ext_resource type="Script" uid="uid://caxr05h8hhigd" path="res://classes/EntryPoint.gd" id="5_aq6rv"]
+[ext_resource type="Script" uid="uid://ctc30v5bcg4h1" path="res://maps/background_2.gd" id="5_wlus0"]
+[ext_resource type="PackedScene" uid="uid://bnsffkjjihpoe" path="res://scene/npc.tscn" id="7_4iqnj"]
+[ext_resource type="Script" uid="uid://dql6bbpb0snba" path="res://dialogue/script/map(6)/nanmin(6).gd" id="9_aolty"]
+[ext_resource type="Script" uid="uid://db14innhov1lm" path="res://dialogue/script/map(6)/area_2d.gd" id="12_1pc28"]
+[ext_resource type="Shader" uid="uid://nyq4mekjuuir" path="res://shader/Mirror.gdshader" id="12_3nw8r"]
+[ext_resource type="PackedScene" uid="uid://c7l0cxj4h544j" path="res://scene/wind.tscn" id="13_3612f"]
+[ext_resource type="PackedScene" uid="uid://c6lxcbxrpvyue" path="res://ui/pause.tscn" id="13_mvms8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wlus0"]
+size = Vector2(127.88, 126.317)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3nw8r"]
+size = Vector2(160, 250)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_8y772"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_sm7qs"]
+seamless = true
+noise = SubResource("FastNoiseLite_8y772")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ah280"]
+shader = ExtResource("12_3nw8r")
+shader_parameter/Texture2DParameter2 = SubResource("NoiseTexture2D_sm7qs")
+
+[node name="Map6" type="Node2D" node_paths=PackedStringArray("a_player")]
+texture_filter = 1
+script = ExtResource("1_aolty")
+a_player = NodePath("Player")
+
+[node name="Player" parent="." node_paths=PackedStringArray("name_of_player") instance=ExtResource("3_md5c6")]
+z_index = 1
+position = Vector2(-424, 212)
+collision_mask = 33
+name_of_player = NodePath(".")
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+zoom = Vector2(0.5, 0.5)
+limit_left = -480
+limit_right = 480
+limit_bottom = 320
+position_smoothing_enabled = true
+rotation_smoothing_enabled = true
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(-19.4866, -43.3125)
+scale = Vector2(0.414945, 0.414945)
+texture = ExtResource("1_8y772")
+
+[node name="matou" type="Marker2D" parent="."]
+position = Vector2(-430, 188)
+scale = Vector2(1.5, 1.5)
+gizmo_extents = 89.4
+script = ExtResource("5_aq6rv")
+metadata/_custom_type_script = "uid://caxr05h8hhigd"
+
+[node name="platform" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(29.4062, 227)
+scale = Vector2(8.3501, 0.103516)
+texture = ExtResource("3_8wm1u")
+metadata/_edit_group_ = true
+
+[node name="StaticBody2D" type="StaticBody2D" parent="platform"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform/StaticBody2D"]
+position = Vector2(0.0597382, -1.33911)
+shape = SubResource("RectangleShape2D_wlus0")
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2(-4, 0)
+collision_layer = 255
+collision_mask = 255
+script = ExtResource("12_1pc28")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(354, 78)
+shape = SubResource("RectangleShape2D_3nw8r")
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+script = ExtResource("5_wlus0")
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_mirroring = Vector2(850, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+texture_filter = 1
+texture_repeat = 3
+position = Vector2(0, -379)
+scale = Vector2(2.04556, 1.98522)
+texture = ExtResource("4_sm7qs")
+centered = false
+
+[node name="connectman" parent="." instance=ExtResource("7_4iqnj")]
+position = Vector2(-266, 171)
+TalkFileName = "labei_connectman3"
+Name = "connectman"
+
+[node name="nanmin" parent="." instance=ExtResource("7_4iqnj")]
+position = Vector2(-693, 202)
+script = ExtResource("9_aolty")
+Name = "nanmin"
+
+[node name="zhouwenbin" parent="." instance=ExtResource("7_4iqnj")]
+position = Vector2(-670, 187)
+script = ExtResource("9_aolty")
+Name = "zhouwenbin"
+
+[node name="nanmin3" parent="." instance=ExtResource("7_4iqnj")]
+position = Vector2(-624, 186)
+script = ExtResource("9_aolty")
+Name = "nanmin3"
+
+[node name="yangcuiying" parent="." instance=ExtResource("7_4iqnj")]
+position = Vector2(-720, 175)
+script = ExtResource("9_aolty")
+Name = "yangcuiying"
+
+[node name="nanmin2" parent="." instance=ExtResource("7_4iqnj")]
+position = Vector2(-651, 199)
+script = ExtResource("9_aolty")
+Name = "nanmin2"
+
+[node name="german" parent="." instance=ExtResource("7_4iqnj")]
+position = Vector2(-584, 200)
+script = ExtResource("9_aolty")
+Name = "german"
+
+[node name="xiashuqin" parent="." instance=ExtResource("7_4iqnj")]
+position = Vector2(-736, 205)
+script = ExtResource("9_aolty")
+Name = "xiashuqin"
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 3.0
+
+[node name="GPUParticles2D" parent="." instance=ExtResource("13_3612f")]
+position = Vector2(-409, 11)
+
+[node name="Mirror" type="Sprite2D" parent="."]
+z_index = 1
+material = SubResource("ShaderMaterial_ah280")
+position = Vector2(5.00015, 347.406)
+scale = Vector2(7.60937, -1.43115)
+texture = ExtResource("3_8wm1u")
+
+[node name="PauseUI" parent="." node_paths=PackedStringArray("player") instance=ExtResource("13_mvms8")]
+hint_word = "和接班人聊聊"
+player = NodePath("../Player")

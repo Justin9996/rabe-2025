@@ -1,0 +1,7 @@
+[signal arg="talking"]
+[style name="New_File"]
+connectman: 什么声音?!
+labei: 好像是炮弹轰炸的声音.
+connectman: 一定是日本人正在进攻南京!前几天中国军队就在城外和日军交火了,日军现在开始攻城了.
+labei: 快!拿出纳粹旗来,我们和日本是同盟,他们不会轰炸我们!
+[signal arg="ending2"]

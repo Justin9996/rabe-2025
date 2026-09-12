@@ -1,0 +1,13 @@
+[gd_scene load_steps=4 format=3 uid="uid://ubcpp6i8q7et"]
+
+[ext_resource type="PackedScene" uid="uid://c6lxcbxrpvyue" path="res://ui/pause.tscn" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://bqjrrij6jgbbf" path="res://global/main.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://d1sswa4phcylr" path="res://ui/main_menu.tscn" id="2_h2yge"]
+
+[node name="RabeDairyGame" type="Node2D"]
+script = ExtResource("1_h2yge")
+
+[node name="MainMenu" parent="." instance=ExtResource("2_h2yge")]
+
+[node name="PauseUI" parent="." instance=ExtResource("1_0xm2m")]
+visible = false

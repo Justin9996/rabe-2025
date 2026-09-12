@@ -1,0 +1,52 @@
+[gd_scene load_steps=5 format=3 uid="uid://ts6ttottohi1"]
+
+[ext_resource type="Script" uid="uid://bmvlsjyevq5jm" path="res://UI/game_end.gd" id="1_2qsq6"]
+[ext_resource type="FontFile" uid="uid://dk5smjwwk3fxv" path="res://asserts/ttf/WenQuanYiBitmapSong16px.ttf" id="1_nawbc"]
+[ext_resource type="Theme" uid="uid://c5p14ll3o4b63" path="res://Resources/StyleBox/Button.tres" id="2_2qsq6"]
+[ext_resource type="Script" uid="uid://3xn7k1dbuwih" path="res://classes/Mybutton.gd" id="3_xtytm"]
+
+[node name="End" type="CanvasLayer"]
+script = ExtResource("1_2qsq6")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+custom_minimum_size = Vector2(200, 100)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_right = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_fonts/normal_font = ExtResource("1_nawbc")
+theme_override_font_sizes/normal_font_size = 60
+text = "死"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Start" type="Button" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -58.5
+offset_top = -59.0
+offset_right = 58.5
+offset_bottom = -22.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("2_2qsq6")
+theme_override_font_sizes/font_size = 20
+text = "重试"
+script = ExtResource("3_xtytm")

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://b7tu4k7035mda"]
+
+[ext_resource type="Script" uid="uid://bvckjmw7vm3ie" path="res://asserts/杂项/mark.gd" id="1_dtrg3"]
+[ext_resource type="Texture2D" uid="uid://dsjh1gmi07c2c" path="res://asserts/杂项/ques.png" id="2_6814g"]
+
+[node name="question" type="Node2D"]
+script = ExtResource("1_dtrg3")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_6814g")

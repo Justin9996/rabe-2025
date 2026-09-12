@@ -1,0 +1,5 @@
+[signal arg="talking"]
+[style name="New_File"]
+nanminB: 不好了,拉贝先生,有日本兵翻围墙进来了.
+labei: [color=gray][i]（震惊）[/i][/color]我去看一眼,有我在,没人能在安全区内肆意妄为.
+[signal arg="ending2"]

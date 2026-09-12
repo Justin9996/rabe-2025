@@ -1,0 +1,143 @@
+[gd_scene load_steps=24 format=3 uid="uid://3dska8hw125r"]
+
+[ext_resource type="Script" uid="uid://vwoam253dll4" path="res://classes/world.gd" id="1_1m6nf"]
+[ext_resource type="PackedScene" uid="uid://cj7ae870hksqw" path="res://scene/player.tscn" id="2_udi8m"]
+[ext_resource type="Texture2D" uid="uid://c7jdpa0q741lq" path="res://asserts/Map/Map2/SNES - New Super Mario World 1 The 12 Magic Orbs Hack - City.png" id="3_xxva0"]
+[ext_resource type="Texture2D" uid="uid://bgmvqffksr1u2" path="res://asserts/Map/Map2/F02739362E3BA3843D672CA847A0958B.png" id="4_78s60"]
+[ext_resource type="Texture2D" uid="uid://c2vlk8gxnudpf" path="res://asserts/Map/Map2/2.png" id="5_yg43i"]
+[ext_resource type="Texture2D" uid="uid://ch1yvakncsdha" path="res://asserts/Map/Map2/鑳屾櫙.png" id="6_3yb0i"]
+[ext_resource type="Texture2D" uid="uid://cfc2etdv45bgj" path="res://asserts/Map/Map2/鍥惧眰 12.png" id="7_c8od2"]
+[ext_resource type="PackedScene" uid="uid://dxuikyv128xtr" path="res://asserts/Object/door.tscn" id="8_nseuc"]
+[ext_resource type="Script" uid="uid://caxr05h8hhigd" path="res://classes/EntryPoint.gd" id="9_f6si4"]
+[ext_resource type="PackedScene" uid="uid://c6lxcbxrpvyue" path="res://ui/pause.tscn" id="10_ph1rt"]
+[ext_resource type="PackedScene" uid="uid://bnsffkjjihpoe" path="res://scene/npc.tscn" id="11_uknfo"]
+[ext_resource type="Script" uid="uid://btoec4dlckcvb" path="res://dialogue/script/map(2)/ribing(23).gd" id="12_rrngm"]
+[ext_resource type="Script" uid="uid://bcd3cg4jgmpba" path="res://dialogue/script/map(2)/door(23).gd" id="13_xxva0"]
+[ext_resource type="PackedScene" uid="uid://b05lke0k21dw5" path="res://scene/text.tscn" id="14_78s60"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hr725"]
+texture = ExtResource("3_xxva0")
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p3mao"]
+texture = ExtResource("4_78s60")
+texture_region_size = Vector2i(19, 19)
+0:45/size_in_atlas = Vector2i(80, 8)
+0:45/0 = 0
+0:45/0/physics_layer_0/polygon_0/points = PackedVector2Array(-769.5, -66.5, 769.5, -66.5, 769.5, 66.5, -769.5, 66.5)
+
+[sub_resource type="TileSet" id="TileSet_geft2"]
+tile_size = Vector2i(19, 19)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_hr725")
+sources/1 = SubResource("TileSetAtlasSource_p3mao")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hnfrh"]
+texture = ExtResource("4_78s60")
+texture_region_size = Vector2i(19, 19)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rtruf"]
+texture = ExtResource("5_yg43i")
+texture_region_size = Vector2i(19, 19)
+0:0/size_in_atlas = Vector2i(80, 45)
+0:0/0 = 0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_s123t"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bw4wa"]
+texture = SubResource("CompressedTexture2D_s123t")
+texture_region_size = Vector2i(19, 19)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_smn47"]
+texture = ExtResource("6_3yb0i")
+texture_region_size = Vector2i(19, 19)
+0:7/size_in_atlas = Vector2i(80, 38)
+0:7/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_nfssw"]
+tile_size = Vector2i(19, 19)
+sources/0 = SubResource("TileSetAtlasSource_hnfrh")
+sources/2 = SubResource("TileSetAtlasSource_rtruf")
+sources/3 = SubResource("TileSetAtlasSource_bw4wa")
+sources/4 = SubResource("TileSetAtlasSource_smn47")
+
+[node name="Map2" type="Node2D" node_paths=PackedStringArray("a_player")]
+scale = Vector2(0.3, 0.3)
+script = ExtResource("1_1m6nf")
+a_player = NodePath("Player")
+
+[node name="Player" parent="." instance=ExtResource("2_udi8m")]
+z_index = 1
+position = Vector2(966.667, 846.667)
+scale = Vector2(0.3, 0.3)
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+position = Vector2(0, 53.3325)
+scale = Vector2(2.64, 2.4)
+limit_left = 0
+limit_right = 680
+limit_bottom = 267
+limit_smoothed = true
+position_smoothing_enabled = true
+position_smoothing_speed = 3.0
+rotation_smoothing_enabled = true
+rotation_smoothing_speed = 3.0
+drag_left_margin = 0.4
+drag_right_margin = 0.4
+
+[node name="ground" type="TileMapLayer" parent="."]
+use_parent_material = true
+position = Vector2(6.66667, 120)
+scale = Vector2(1.5, 1.5)
+tile_map_data = PackedByteArray(0, 0, 39, 0, 29, 0, 1, 0, 0, 0, 45, 0, 0, 0)
+tile_set = SubResource("TileSet_geft2")
+
+[node name="house" type="TileMapLayer" parent="."]
+position = Vector2(6.66667, 120)
+scale = Vector2(1.5, 1.5)
+tile_map_data = PackedByteArray(0, 0, 39, 0, 3, 0, 2, 0, 0, 0, 0, 0, 0, 0)
+tile_set = SubResource("TileSet_nfssw")
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+
+[node name="sky" type="ParallaxLayer" parent="ParallaxBackground"]
+position = Vector2(2, 68)
+motion_scale = Vector2(0.3, 0.3)
+motion_mirroring = Vector2(600, 0)
+
+[node name="图层12" type="Sprite2D" parent="ParallaxBackground/sky"]
+position = Vector2(447, -93)
+scale = Vector2(1.7534, 1.7534)
+texture = ExtResource("7_c8od2")
+
+[node name="Church" type="Marker2D" parent="."]
+position = Vector2(1136.67, 743.333)
+scale = Vector2(1.7, 1.7)
+script = ExtResource("9_f6si4")
+metadata/_custom_type_script = "uid://caxr05h8hhigd"
+
+[node name="PauseUI" parent="." node_paths=PackedStringArray("player") instance=ExtResource("10_ph1rt")]
+visible = false
+hint_word = "向日本兵讯问司机的去向"
+player = NodePath("../Player")
+
+[node name="ribing" parent="." instance=ExtResource("11_uknfo")]
+position = Vector2(743.333, 780)
+scale = Vector2(2.33, 2.33)
+script = ExtResource("12_rrngm")
+TalkFileName = "whereisdriver"
+Name = "ribing"
+
+[node name="ChurchDoor2" parent="." instance=ExtResource("8_nseuc")]
+position = Vector2(1960, 690)
+scale = Vector2(4, 4)
+script = ExtResource("13_xxva0")
+Door = 1
+
+[node name="Text" parent="ChurchDoor2" instance=ExtResource("14_78s60")]
+visible = false
+next_scene = "uid://c8nv0seeblhi7"
+entry_point = "Garden"
+line_number = 4

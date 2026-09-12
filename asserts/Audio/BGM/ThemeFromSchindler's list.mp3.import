@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bb8om5ghnjy6u"
+path="res://.godot/imported/ThemeFromSchindler's list.mp3-f7cd0e31072d8422ff95434bc868f712.mp3str"
+
+[deps]
+
+source_file="res://asserts/Audio/BGM/ThemeFromSchindler's list.mp3"
+dest_files=["res://.godot/imported/ThemeFromSchindler's list.mp3-f7cd0e31072d8422ff95434bc868f712.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

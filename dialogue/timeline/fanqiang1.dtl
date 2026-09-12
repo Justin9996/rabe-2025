@@ -1,0 +1,6 @@
+[signal arg="talking"]
+[style name="New_File"]
+labei: 这是今天磨坊刚送来的新鲜蚕豆[color=gray][i]（轻轻按住发抖的老妇人的手）[/i][/color]...孩子们碗里的粥，我特意多放了两勺糖。
+nanminA: [color=gray][i]（将食物紧贴胸口鞠躬）[/i][/color]"您连自己的晚餐都分出来了...[color=gray][i]（哽咽）[/i][/color]这袋米还是留着您...
+labei:[color=gray][i]（笑着拍拍空罐头）[/i][/color]"我在西门子工作时，可是柏林出了名的罐头收藏家——[color=gray][i]（眨眼）[/i][/color]存货够吃到春天呢。"
+[signal arg="ending1"]

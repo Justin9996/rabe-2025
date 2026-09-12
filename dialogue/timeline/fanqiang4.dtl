@@ -1,0 +1,13 @@
+[signal arg="talking"]
+[style name="New_File"]
+labei:[color=gray][i]高声喝止[/i][/color] 站住！
+ribingA: 怎么?
+labei: [color=gray][i]指向三米高的围墙[/i][/color] 请原路返回——从哪里翻进来，就从哪里爬出去！
+ribingA: [color=gray][i]面部抽搐青筋暴起[/i][/color] 你敢羞辱皇军？！...这些支那人值得你送命？
+labei: 每个生命都值得捍卫！
+ribingA: 那你就...好好活着[color=gray][i]（阴森低语）[/i][/color] 少管闲事。
+ribingA: [color=grey][i](愤怒地环视一圈)[/i][/color]你们都等着吧!
+nanminB: [color=gray][i]老者颤巍巍站起来[/i][/color] 您用性命护着我们啊...[color=gray][i]（啜泣声四起）[/i][/color]
+labei: [color=gray][i]扶起老人转向众人[/i][/color] 大家继续吃饭吧!只要我约翰·拉贝还有一口气[color=gray][i]（攥紧拳头）[/i][/color] 绝不让暴行踏进安全区半步！
+labei: [color=gray][i]今天终于忙完了，回房间休息一下吧[/i][/color]
+[signal arg="ending4"]

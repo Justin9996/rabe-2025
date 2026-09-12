@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://ch7e0moyq7xle"]
+
+[ext_resource type="Script" uid="uid://bvckjmw7vm3ie" path="res://asserts/杂项/mark.gd" id="1_0jm2c"]
+[ext_resource type="Texture2D" uid="uid://b6kc0k2n3plv6" path="res://asserts/杂项/exclamation.png" id="1_uhqqe"]
+
+[node name="exclamation" type="Node2D"]
+script = ExtResource("1_0jm2c")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(3.33333, 3.33333)
+texture = ExtResource("1_uhqqe")

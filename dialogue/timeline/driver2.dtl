@@ -1,0 +1,9 @@
+[style name="New_File"]
+[signal arg="talking"]
+ribingA:（日语）滚回车里！
+driver:（困惑）你说什么？
+ribingA:（日语）把帽子摘下来！
+driver:（不解）什么意思？
+ribingA:（拖走司机）你不懂规矩！
+driver:（大喊）老板，老板！
+[signal arg="ending2"]

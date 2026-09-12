@@ -1,0 +1,30 @@
+[gd_scene load_steps=8 format=3 uid="uid://ctjb2qlm402pm"]
+
+[ext_resource type="Script" uid="uid://bxype6dhe6hrf" path="res://Script/grass.gd" id="1_2qnaq"]
+[ext_resource type="Shader" uid="uid://de5oyqnbpk6x4" path="res://Script/grass.gdshader" id="2_pmnf0"]
+[ext_resource type="Texture2D" uid="uid://b2qqlq2vyleld" path="res://asserts/Object/LongGrassTexture.png" id="3_pehwq"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_lquwl"]
+shader = ExtResource("2_pmnf0")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7mycd"]
+shader = ExtResource("2_pmnf0")
+
+[sub_resource type="QuadMesh" id="QuadMesh_1bvp3"]
+material = SubResource("ShaderMaterial_7mycd")
+size = Vector2(14, -14)
+
+[sub_resource type="MultiMesh" id="MultiMesh_lquwl"]
+use_custom_data = true
+mesh = SubResource("QuadMesh_1bvp3")
+
+[node name="Grass" type="Area2D"]
+script = ExtResource("1_2qnaq")
+
+[node name="MultiMeshInstance2D" type="MultiMeshInstance2D" parent="."]
+material = SubResource("ShaderMaterial_lquwl")
+multimesh = SubResource("MultiMesh_lquwl")
+texture = ExtResource("3_pehwq")
+
+[connection signal="body_entered" from="." to="." method="handle_body_enter"]
+[connection signal="body_exited" from="." to="." method="handle_body_exit"]

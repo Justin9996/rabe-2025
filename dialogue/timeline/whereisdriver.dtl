@@ -1,0 +1,10 @@
+[style name="New_File"]
+[signal arg="talking"]
+labei: 小王？[color=gray][i]（走出教堂，环顾四周，找不到司机）[/i][/color] 我的司机呢？[color=gray][i]（看着翻倒的帽子）[/i][/color] 
+shaozuo: [color=gray][i]用刺刀挑起沾泥的帽子[/i][/color] 他获得了武士的荣耀。
+labei:[color=gray][i]（震惊）[/i][/color]你是什么意思？
+shaozuo: [color=gray][i]冷笑着擦拭刀锋[/i][/color] 他刚刚和人一起被拉走斩首了，这是百人斩的新纪录。能登上日本报纸是他的荣幸。
+labei: [color=gray][i]（摘下帽子，深吸一口气，愤怒与无奈交织）...[/i][/color] ...
+labei: [color=gray][i]将帽子庄重戴回头顶[/i][/color] 这就是你们的"荣耀"？
+labei: [color=gray][i]我必须守护这些人，不能让他们成为下一个牺牲品。  [/i][/color]
+[signal arg="ending"]

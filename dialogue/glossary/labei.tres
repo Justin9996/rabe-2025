@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DialogicGlossary" load_steps=2 format=3 uid="uid://c7iw46wcnmiwj"]
+
+[ext_resource type="Script" uid="uid://p65kwi6k4d8w" path="res://addons/dialogic/Modules/Glossary/glossary_resource.gd" id="1_3leyb"]
+
+[resource]
+script = ExtResource("1_3leyb")
+entries = {
+"拉贝": {
+"case_sensitive": false,
+"extra": "由约翰·拉贝本人所著的《拉贝日记》于1997年出版，并被译为中、英、日、德四种语言，被公认为是研究南京大屠杀事件数量最多、保存得最为完整的史料。",
+"name": "拉贝",
+"text": "约翰·拉贝于1882年11月23日出生，1908年8月18日到达中国，先后在德国西门子驻北京分公司、南京分公司工作。1937年11月，发起并成立南京国际安全区并担任主席，以其在1937年—1938年的南京大屠杀期间的人道主义行为、以及作为南京大屠杀证据的《拉贝日记》而著名。 [1]第二次世界大战结束后，拉贝因曾是纳粹党员而先后被苏联和英国逮捕。鉴于在南京时的功绩，得到国民政府每月金钱和粮食接济。1950年1月5日在德国因中风去世。",
+"title": "约翰·拉贝（John H. D. Rabe，1882年11月23日－1950年1月5日），德国人，出生于德国汉堡市，西门子洋行代理人 、南京安全区主席。"
+}
+}
+enabled = true
+_translation_id = ""
+_translation_keys = {}

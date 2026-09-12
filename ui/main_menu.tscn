@@ -1,0 +1,574 @@
+[gd_scene load_steps=22 format=3 uid="uid://d1sswa4phcylr"]
+
+[ext_resource type="Script" uid="uid://xli8lwwswial" path="res://ui/main_menu.gd" id="1_irxef"]
+[ext_resource type="Texture2D" uid="uid://cr01o10qhma7q" path="res://asserts/UI/Back.png" id="2_e2l4f"]
+[ext_resource type="Texture2D" uid="uid://c6peiuq80excl" path="res://asserts/UI/Menu.png" id="3_n5rqp"]
+[ext_resource type="FontFile" uid="uid://dk5smjwwk3fxv" path="res://asserts/Front/WenQuanYiBitmapSong16px.ttf" id="4_n5rqp"]
+[ext_resource type="Theme" uid="uid://c5p14ll3o4b63" path="res://resources/StyleBox/Button.tres" id="4_tcix6"]
+[ext_resource type="Theme" uid="uid://cbw5wqt3g88cu" path="res://resources/StyleBox/Title.tres" id="6_e2l4f"]
+[ext_resource type="Script" uid="uid://3xn7k1dbuwih" path="res://classes/Mybutton.gd" id="7_mmlvu"]
+[ext_resource type="StyleBox" uid="uid://cg5mravwy7h4m" path="res://resources/StyleBox/SubTitle.tres" id="7_ok7cu"]
+[ext_resource type="Theme" uid="uid://dfj0ox0swehyk" path="res://resources/StyleBox/CheckBox.tres" id="8_waa4j"]
+[ext_resource type="Script" uid="uid://bkcbh2m6ets8l" path="res://classes/VolumeSlider.gd" id="12_mmlvu"]
+[ext_resource type="Texture2D" uid="uid://c2tjux6wg5o4x" path="res://asserts/UI/subtitle.png" id="12_n5rqp"]
+
+[sub_resource type="Theme" id="Theme_ibotj"]
+
+[sub_resource type="Theme" id="Theme_irxef"]
+Label/colors/font_color = Color(0, 0, 0, 1)
+Label/colors/font_outline_color = Color(0, 0, 0, 1)
+Label/constants/outline_size = 3
+Label/font_sizes/font_size = 18
+Label/fonts/font = ExtResource("4_n5rqp")
+Label/styles/normal = ExtResource("7_ok7cu")
+
+[sub_resource type="Animation" id="Animation_mmlvu"]
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MainMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.366021, 1),
+"update": 0,
+"values": [Vector2(0, 700), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SettingsMenu:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 700)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CreditsMenu:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 700)]
+}
+
+[sub_resource type="Animation" id="Animation_bpm4f"]
+resource_name = "close_Setting"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SettingsMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.482968, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 690.691)]
+}
+
+[sub_resource type="Animation" id="Animation_t2nhh"]
+resource_name = "credits_close"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CreditsMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.307786, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 700)]
+}
+
+[sub_resource type="Animation" id="Animation_voib7"]
+resource_name = "credits_enter"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CreditsMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.287175, 1),
+"update": 0,
+"values": [Vector2(0, 700), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_7137b"]
+resource_name = "main_close"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MainMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.353553, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 534.534)]
+}
+
+[sub_resource type="Animation" id="Animation_tcix6"]
+resource_name = "main_enter"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MainMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.420448, 1),
+"update": 0,
+"values": [Vector2(0, 534.534), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_aorne"]
+resource_name = "open_Setting"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SettingsMenu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.517632, 1),
+"update": 0,
+"values": [Vector2(0, 690.691), Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_aorne"]
+_data = {
+&"RESET": SubResource("Animation_mmlvu"),
+&"close_Setting": SubResource("Animation_bpm4f"),
+&"credits_close": SubResource("Animation_t2nhh"),
+&"credits_enter": SubResource("Animation_voib7"),
+&"main_close": SubResource("Animation_7137b"),
+&"main_enter": SubResource("Animation_tcix6"),
+&"open_Setting": SubResource("Animation_aorne")
+}
+
+[node name="UI" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -1.0
+offset_right = 1439.0
+offset_bottom = 960.0
+scale = Vector2(0.333, 0.333)
+script = ExtResource("1_irxef")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = -100
+position = Vector2(730, 479)
+scale = Vector2(0.967773, 0.967773)
+texture = ExtResource("2_e2l4f")
+
+[node name="MainMenu" type="Control" parent="."]
+anchors_preset = 0
+offset_top = 700.0
+offset_bottom = 700.0
+
+[node name="MainBack" type="NinePatchRect" parent="MainMenu"]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 539.0
+offset_top = 490.0
+offset_right = 659.0
+offset_bottom = 617.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3, 3)
+theme = SubResource("Theme_ibotj")
+texture = ExtResource("3_n5rqp")
+region_rect = Rect2(-0.625401, -0.758392, 48.2324, 33.5332)
+patch_margin_left = 8
+patch_margin_top = 9
+patch_margin_right = 7
+patch_margin_bottom = 6
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="MainButtons" type="VBoxContainer" parent="MainMenu"]
+layout_mode = 0
+offset_left = 579.0
+offset_top = 520.0
+offset_right = 859.0
+offset_bottom = 770.0
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Start" type="Button" parent="MainMenu/MainButtons"]
+layout_mode = 2
+theme = ExtResource("4_tcix6")
+text = "新的开始"
+script = ExtResource("7_mmlvu")
+
+[node name="Continue" type="Button" parent="MainMenu/MainButtons"]
+layout_mode = 2
+theme = ExtResource("4_tcix6")
+text = "旧的回忆"
+script = ExtResource("7_mmlvu")
+
+[node name="Setting" type="Button" parent="MainMenu/MainButtons"]
+layout_mode = 2
+theme = ExtResource("4_tcix6")
+text = "设置"
+script = ExtResource("7_mmlvu")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainMenu/MainButtons"]
+layout_mode = 2
+theme_override_constants/separation = 42
+alignment = 1
+
+[node name="Credits" type="Button" parent="MainMenu/MainButtons/HBoxContainer"]
+layout_mode = 2
+theme = ExtResource("4_tcix6")
+text = " ❤ "
+script = ExtResource("7_mmlvu")
+
+[node name="Quit" type="Button" parent="MainMenu/MainButtons/HBoxContainer"]
+layout_mode = 2
+theme = ExtResource("4_tcix6")
+text = "退出"
+script = ExtResource("7_mmlvu")
+
+[node name="SettingsMenu" type="Control" parent="."]
+anchors_preset = 0
+offset_top = 700.0
+offset_bottom = 700.0
+
+[node name="SettingBack" type="NinePatchRect" parent="SettingsMenu"]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 360.0
+offset_top = 317.958
+offset_right = 600.0
+offset_bottom = 523.958
+grow_horizontal = 2
+scale = Vector2(3, 3)
+theme = SubResource("Theme_ibotj")
+texture = ExtResource("3_n5rqp")
+region_rect = Rect2(-0.625401, -0.758392, 48.0207, 33.1641)
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 6
+patch_margin_bottom = 7
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="SettingsMenu" type="VBoxContainer" parent="SettingsMenu"]
+layout_mode = 0
+offset_left = 421.982
+offset_top = 358.949
+offset_right = 1021.98
+offset_bottom = 898.949
+theme_override_constants/separation = 0
+
+[node name="Node" type="Control" parent="SettingsMenu/SettingsMenu"]
+layout_mode = 2
+
+[node name="NinePatchRect" type="NinePatchRect" parent="SettingsMenu/SettingsMenu/Node"]
+layout_mode = 0
+offset_left = 135.0
+offset_top = -5.0
+offset_right = 295.0
+offset_bottom = 40.0
+scale = Vector2(2, 2)
+texture = ExtResource("12_n5rqp")
+region_rect = Rect2(0, 0, 48.0583, 15.4252)
+patch_margin_left = 4
+patch_margin_top = 4
+patch_margin_right = 5
+patch_margin_bottom = 5
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="Label4" type="Label" parent="SettingsMenu/SettingsMenu/Node"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 0
+offset_left = 2.0
+offset_top = 6.0
+offset_right = 590.0
+offset_bottom = 73.0
+theme = SubResource("Theme_irxef")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 64
+text = "设置"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Label4" type="Label" parent="SettingsMenu/SettingsMenu"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+text = "     "
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="fullscreen" type="CheckBox" parent="SettingsMenu/SettingsMenu"]
+custom_minimum_size = Vector2(600, 80)
+layout_mode = 2
+theme = ExtResource("8_waa4j")
+theme_override_font_sizes/font_size = 32
+text = "全屏  "
+alignment = 1
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("7_mmlvu")
+
+[node name="main_vol_slider" type="HSlider" parent="SettingsMenu/SettingsMenu"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+min_value = 0.01
+max_value = 1.0
+step = 0.001
+value = 0.01
+script = ExtResource("12_mmlvu")
+
+[node name="Label" type="Label" parent="SettingsMenu/SettingsMenu/main_vol_slider"]
+custom_minimum_size = Vector2(600, -16)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+theme_override_font_sizes/font_size = 32
+text = "主音量"
+horizontal_alignment = 1
+
+[node name="music_vol_slider2" type="HSlider" parent="SettingsMenu/SettingsMenu"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+min_value = 0.01
+max_value = 1.0
+step = 0.001
+value = 0.01
+script = ExtResource("12_mmlvu")
+bus = 1
+
+[node name="Label" type="Label" parent="SettingsMenu/SettingsMenu/music_vol_slider2"]
+custom_minimum_size = Vector2(600, -16)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+theme_override_font_sizes/font_size = 32
+text = "音乐音量"
+horizontal_alignment = 1
+
+[node name="sfx_vol_slider3" type="HSlider" parent="SettingsMenu/SettingsMenu"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+max_value = 1.0
+step = 0.001
+value = 0.01
+script = ExtResource("12_mmlvu")
+bus = 2
+
+[node name="Label" type="Label" parent="SettingsMenu/SettingsMenu/sfx_vol_slider3"]
+custom_minimum_size = Vector2(600, -16)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+theme_override_font_sizes/font_size = 32
+text = "音效音量"
+horizontal_alignment = 1
+
+[node name="video_vol_slide" type="HSlider" parent="SettingsMenu/SettingsMenu"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+min_value = 0.01
+max_value = 1.0
+step = 0.001
+value = 0.01
+script = ExtResource("12_mmlvu")
+bus = 3
+
+[node name="Label" type="Label" parent="SettingsMenu/SettingsMenu/video_vol_slide"]
+custom_minimum_size = Vector2(600, -16)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+theme_override_font_sizes/font_size = 32
+text = "媒体音量"
+horizontal_alignment = 1
+
+[node name="Back" type="Button" parent="SettingsMenu/SettingsMenu"]
+layout_mode = 2
+theme = ExtResource("4_tcix6")
+text = "返回"
+script = ExtResource("7_mmlvu")
+
+[node name="CreditsMenu" type="Control" parent="."]
+anchors_preset = 0
+offset_top = 700.0
+offset_bottom = 700.0
+
+[node name="CreditsBack" type="NinePatchRect" parent="CreditsMenu"]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 360.0
+offset_top = 380.0
+offset_right = 600.0
+offset_bottom = 540.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3, 3)
+theme = SubResource("Theme_ibotj")
+texture = ExtResource("3_n5rqp")
+region_rect = Rect2(-0.625401, -0.758392, 48.6107, 32.934)
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 6
+patch_margin_bottom = 6
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="CreditsMenu" type="VBoxContainer" parent="CreditsMenu"]
+layout_mode = 0
+offset_left = 440.0
+offset_top = 410.0
+offset_right = 1040.0
+offset_bottom = 820.0
+theme_override_constants/separation = 16
+
+[node name="Node" type="Control" parent="CreditsMenu/CreditsMenu"]
+layout_mode = 2
+
+[node name="NinePatchRect" type="NinePatchRect" parent="CreditsMenu/CreditsMenu/Node"]
+layout_mode = 0
+offset_left = 119.0
+offset_top = -7.0
+offset_right = 279.0
+offset_bottom = 38.0
+scale = Vector2(2, 2)
+texture = ExtResource("12_n5rqp")
+region_rect = Rect2(0, 0, 48.0583, 15.4252)
+patch_margin_left = 4
+patch_margin_top = 4
+patch_margin_right = 5
+patch_margin_bottom = 5
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="Label4" type="Label" parent="CreditsMenu/CreditsMenu/Node"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 0
+offset_left = -14.0
+offset_top = 4.0
+offset_right = 574.0
+offset_bottom = 71.0
+theme = SubResource("Theme_irxef")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 64
+text = "最后一组"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Label4" type="Label" parent="CreditsMenu/CreditsMenu"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_n5rqp")
+theme_override_font_sizes/font_size = 64
+text = "     "
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label" type="Label" parent="CreditsMenu/CreditsMenu"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_n5rqp")
+theme_override_font_sizes/font_size = 64
+text = "南园二舍0219"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label2" type="Label" parent="CreditsMenu/CreditsMenu"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_n5rqp")
+theme_override_font_sizes/font_size = 64
+text = "梁陈 袁琨林"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label3" type="Label" parent="CreditsMenu/CreditsMenu"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_n5rqp")
+theme_override_font_sizes/font_size = 64
+text = "章展豪 魏思远"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Back" type="Button" parent="CreditsMenu/CreditsMenu"]
+layout_mode = 2
+theme = ExtResource("4_tcix6")
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+text = "返回"
+script = ExtResource("7_mmlvu")
+
+[node name="Special" type="Button" parent="CreditsMenu"]
+offset_left = 1018.02
+offset_top = 408.108
+offset_right = 1060.02
+offset_bottom = 445.108
+theme = ExtResource("4_tcix6")
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+text = "❤"
+script = ExtResource("7_mmlvu")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_aorne")
+}
+autoplay = "RESET"
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = -1
+offset_left = -1.0
+offset_right = 1439.0
+offset_bottom = 400.0
+theme = ExtResource("6_e2l4f")
+theme_override_colors/font_color = Color(0.945098, 0.898039, 0.690196, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 260
+text = "拉贝日记"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="MainMenu/MainButtons/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="MainMenu/MainButtons/Continue" to="." method="_on_continue_pressed"]
+[connection signal="pressed" from="MainMenu/MainButtons/Setting" to="." method="_on_setting_pressed"]
+[connection signal="pressed" from="MainMenu/MainButtons/HBoxContainer/Credits" to="." method="_on_credits_pressed"]
+[connection signal="pressed" from="MainMenu/MainButtons/HBoxContainer/Quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="SettingsMenu/SettingsMenu/Back" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="CreditsMenu/CreditsMenu/Back" to="." method="_on_back_pressed"]
