@@ -29,16 +29,25 @@
 ## 结果
 
 - **南京大学 2025 EL 程序设计大赛 交互组 三等奖**
-- 完整可运行作品，含 6 个关卡场景
+- 完整作品含 6 个关卡场景，58 个 GDScript 脚本、37 个场景文件
 
-## 如何运行
+## 关于本仓库
 
-1. 下载并安装 [Godot 4.x](https://godotengine.org/download)
-2. 克隆本仓库
-3. 用 Godot 打开 `project.godot`
-4. 按 F5 运行
+本仓库用于**展示游戏源码**（脚本、场景、着色器、工程配置），呈现实现方式。
 
-> 注：`addons/` 目录（Dialogic 插件）未纳入本仓库，首次运行前需通过 Godot 资产库安装 Dialogic。
+以下内容**未纳入**本仓库：
+
+- `addons/` — Dialogic 对话插件（第三方开源，可从官方渠道获取）
+- 单个超过 5 MB 的音视频素材（6 个 BGM 与过场视频，合计约 315 MB）
+
+> 受 GitHub 单文件 100 MiB 硬上限与仓库体积控制所限，完整工程未全部上传。
+
+如需在本地运行：
+
+1. 安装 [Godot 4.x](https://godotengine.org/download)
+2. 通过 Godot 资产库安装 [Dialogic](https://github.com/dialogic-godot/dialogic)
+3. 将完整音视频素材放回 `asserts/Audio/` 与 `asserts/Video/`
+4. 用 Godot 打开 `project.godot`，按 F5 运行
 
 ## 参考与致谢
 
