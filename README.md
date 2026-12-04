@@ -30,23 +30,10 @@
 - **南京大学 2025 EL 程序设计大赛 交互组 三等奖**（小组作品）
 - 完整作品含 11 张地图场景；全工程 58 个 GDScript 脚本、37 个场景文件、4 个自定义 shader
 
-## 关于本仓库
+## 游戏效果展示
 
-本仓库用于**展示游戏源码**（脚本、场景、着色器、工程配置），呈现实现方式。
-
-以下内容**未纳入**本仓库：
-
-- `addons/` — Dialogic 对话插件（第三方开源，可从官方渠道获取）
-- 单个超过 5 MB 的音视频素材（6 个 BGM 与过场视频，合计约 315 MB）
-
-> 受 GitHub 单文件 100 MiB 硬上限与仓库体积控制所限，完整工程未全部上传。
-
-如需在本地运行：
-
-1. 安装 [Godot 4.x](https://godotengine.org/download)
-2. 通过 Godot 资产库安装 [Dialogic](https://github.com/dialogic-godot/dialogic)
-3. 将完整音视频素材放回 `asserts/Audio/` 与 `asserts/Video/`
-4. 用 Godot 打开 `project.godot`，按 F5 运行
+可前往B站视频查看我们的效果呈现
+https://www.bilibili.com/video/BV1dT7tzAENU/?spm_id_from=333.1387.favlist.content.click&vd_source=77b856e2538881522b02b7d625ac2e46
 
 ## 参考与致谢
 
