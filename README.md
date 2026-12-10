@@ -32,8 +32,7 @@
 
 ## 游戏效果展示
 
-可前往B站视频查看我们的效果呈现
-https://www.bilibili.com/video/BV1dT7tzAENU/?spm_id_from=333.1387.favlist.content.click&vd_source=77b856e2538881522b02b7d625ac2e46
+可前往[B站视频](https://www.bilibili.com/video/BV1dT7tzAENU/?spm_id_from=333.1387.favlist.content.click&vd_source=77b856e2538881522b02b7d625ac2e46)查看我们的效果呈现
 
 ## 参考与致谢
 
