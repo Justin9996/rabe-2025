@@ -43,7 +43,7 @@
 
 运行环境：**Godot 4.4**（`project.godot` 使用 Forward Plus 渲染）+ 第三方对话插件 **Dialogic 2**（Godot 4 版）。
 
-> ⚠️ `.gitignore` 排除了 `addons/`，所以**仓库里没有附带 Dialogic 插件**；而 `project.godot` 的 autoload 引用了 `res://addons/dialogic/Core/DialogicGameHandler.gd`。没有插件时打开工程会报该 autoload 缺失。
+>  `.gitignore` 排除了 `addons/`，所以**仓库里没有附带 Dialogic 插件**；而 `project.godot` 的 autoload 引用了 `res://addons/dialogic/Core/DialogicGameHandler.gd`。没有插件时打开工程会报该 autoload 缺失。
 
 步骤：
 
@@ -51,4 +51,3 @@
 2. 用 Godot 4.4 打开本目录（首次导入会生成 `.godot/` 缓存）。
 3. 确认插件启用后按 F5 运行；主场景是 `res://main.tscn`。
 
-不想装环境也可以直接看 [B 站演示视频](https://www.bilibili.com/video/BV1dT7tzAENU/)。
